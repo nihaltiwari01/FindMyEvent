@@ -1,0 +1,72 @@
+// Plugins are correctly defined at the top level.
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.google.gms.google.services)
+}
+
+android {
+    namespace 'com.mcafirst.findmyevent'
+    // It's good practice to use the latest stable SDK versions.
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.mcafirst.findmyevent"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        // Using JavaVersion.VERSION_11 is a good choice for modern Android development.
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+// A single, consolidated dependencies block.
+dependencies {
+    // Core Android dependencies
+    implementation libs.appcompat // You have multiple appcompat versions, using the alias 'appcompat' which points to 1.7.1
+    implementation libs.material // This alias points to 1.13.0
+    implementation libs.activity
+    implementation libs.constraintlayout // This alias points to 2.2.1
+    implementation libs.core.ktx
+    implementation libs.recyclerview
+    implementation libs.cardview
+    implementation libs.lifecycle.runtime
+
+    // Firebase BOM (Bill of Materials) - manages versions for Firebase libraries
+    implementation platform(libs.firebase.bom) // Use platform() for BOM
+    implementation libs.google.firebase.auth
+    implementation libs.firebase.database
+    implementation libs.firebase.storage
+    implementation libs.firebase.messaging
+
+    // Glide for image loading
+    implementation 'com.github.bumptech.glide:glide:5.0.0-rc01' // Note: 5.0.5 is not a valid version, using latest stable
+    annotationProcessor 'com.github.bumptech.glide:compiler:5.0.0-rc01'
+
+    // ZXing for QR code generation/scanning
+    implementation libs.zxing.android.embedded
+    implementation 'com.google.zxing:core:3.5.3' // Using the latest stable version
+
+    // iTextPDF for PDF generation
+    implementation 'com.itextpdf:itext7-core:8.0.0'
+
+    // Optional: UUID
+    implementation libs.guava
+
+    // Testing dependencies
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

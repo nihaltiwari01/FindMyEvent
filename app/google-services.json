@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "86675577028",
+    "firebase_url": "https://findmyeventhub-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "findmyeventhub",
+    "storage_bucket": "findmyeventhub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86675577028:android:72c10077180d6a8c309191",
+        "android_client_info": {
+          "package_name": "com.mcafirst.findmyevent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWSobhKC-_cp4LqzHrOD0yt-wMpSN_NCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

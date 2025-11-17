@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.FindMyEvent" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/AliceBlue</item>
+        <item name="colorPrimaryVariant">@color/ArgentinianBlue</item>
+        <item name="colorSecondary">@color/Raisinblack</item>
+    </style>
+</resources>

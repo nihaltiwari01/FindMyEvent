@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FindMyEvent</string>
+    <string name="qr_code">QR Code</string>
+    <string-array name="event_categories">
+        <item>All</item>
+        <item>tech</item>
+        <item>cultural</item>
+        <item>club</item>
+        <item>other</item>
+    </string-array>
+    <string-array name="sort_options">
+        <item>Sort by Date</item>
+        <item>Sort by Upvotes</item>
+    </string-array>
+</resources>
